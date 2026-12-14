@@ -1,0 +1,229 @@
+# ─────────────────────────────────────────────────────────────
+#  Nepal cricket journey: milestones
+#
+#  One [[milestone]] per moment, in date order (the builder checks).
+#  date   "YYYY", "YYYY-MM" or "YYYY-MM-DD"
+#  kind   one of: foundation, debut, win, record, women, growth
+#  stat / stat_label   the big number on the card and its caption
+#  source / source_url where the fact comes from (shown on the page)
+# ─────────────────────────────────────────────────────────────
+
+[[milestone]]
+id = "can-founded"
+date = "1946"
+kind = "foundation"
+title = "The Cricket Association of Nepal is founded"
+stat = "1946"
+stat_label = "CAN founded"
+body = "Cricket first came to Nepal with the ruling Rana families in the early 20th century. In 1946 the game got its own governing body, the Cricket Association of Nepal (CAN)."
+source = "ESPNcricinfo"
+source_url = "https://www.espncricinfo.com/team/nepal-33"
+
+[[milestone]]
+id = "icc-associate"
+date = "1996"
+kind = "foundation"
+title = "Nepal becomes an ICC Associate Member"
+stat = "1996"
+stat_label = "ICC Associate"
+body = "Joining the International Cricket Council as an Associate opened the door to international tournaments, and to the long climb through the World Cricket League."
+source = "ESPNcricinfo"
+source_url = "https://www.espncricinfo.com/team/nepal-33"
+
+[[milestone]]
+id = "first-t20i"
+date = "2014-03-16"
+kind = "debut"
+title = "World T20 debut, and a win: Nepal beat Hong Kong by 80 runs"
+stat = "80"
+stat_label = "run win on debut"
+body = "Nepal's first global tournament and first official T20 international, played in Chittagong at the 2014 World T20. They marked it with an 80-run win."
+source = "The Kathmandu Post"
+source_url = "https://kathmandupost.com/sports/2026/04/28/how-nepal-built-a-cricketing-identity-in-a-decade"
+
+[[milestone]]
+id = "beat-afghanistan-2014"
+date = "2014-03"
+kind = "win"
+title = "Afghanistan beaten at the World T20"
+stat = "2"
+stat_label = "wins at their first World Cup"
+body = "Nepal followed up with a win over Afghanistan, then an Associate nation, to finish their first World Cup with two victories. It would be 12 years before their next World Cup win."
+source = "Dawn"
+source_url = "https://www.dawn.com/news/1973920"
+
+[[milestone]]
+id = "odi-status"
+date = "2018-03-15"
+kind = "growth"
+title = "ODI status, won in Zimbabwe"
+stat = "ODI"
+stat_label = "status for the first time"
+body = "Victory over Papua New Guinea in a play-off at the 2018 Cricket World Cup Qualifier made Nepal a one-day international nation for the first time."
+source = "ICC"
+source_url = "https://www.icc-cricket.com/news/the-netherlands-line-up-historic-odi-series-against-nepal"
+
+[[milestone]]
+id = "first-odi"
+date = "2018-08-01"
+kind = "debut"
+title = "First ever ODI, against the Netherlands in Amstelveen"
+stat = "1"
+stat_label = "first one-day international"
+body = "Nepal lost their first ODI by 55 runs, but the occasion itself was history: the first time a Nepali side played the 50-over international format."
+source = "The Kathmandu Post"
+source_url = "https://kathmandupost.com/miscellaneous/2018/08/04/the-long-innings"
+
+[[milestone]]
+id = "first-odi-win"
+date = "2018-08-03"
+kind = "win"
+title = "First ODI win, by a single run"
+stat = "1 run"
+stat_label = "first ODI win"
+body = "Just two days later, Nepal beat the Netherlands off the last ball to level the series. It set the tone for a team fans would come to call the Cardiac Kids."
+source = "ICC"
+source_url = "https://www.icc-cricket.com/news/netherlands-big-lesson-on-odi-return-it-isnt-over-till-its-over"
+
+[[milestone]]
+id = "anjali-6-0"
+date = "2019-12-02"
+kind = "women"
+title = "Anjali Chand takes 6 for 0 on debut"
+stat = "6/0"
+stat_label = "best figures in T20I history"
+body = "In Pokhara at the South Asian Games, debutant Anjali Chand took six wickets in 13 balls without conceding a run, including a hat-trick. Maldives were all out for 16, and it was the best bowling figures in any T20 international."
+source = "The Kathmandu Post"
+source_url = "https://kathmandupost.com/cricket/2019/12/02/t20-records-galore-as-nepal-make-short-work-of-maldives"
+
+[[milestone]]
+id = "usa-35"
+date = "2020-02-12"
+kind = "record"
+title = "USA bowled out for 35 in Kirtipur"
+stat = "35"
+stat_label = "joint-lowest ODI total"
+body = "Sandeep Lamichhane (6 for 16) and Sushan Bhari (4 for 5) shared all ten wickets in just 12 overs. It equalled the lowest total in ODI history and set the record for the fewest balls needed to bowl a side out."
+source = "ICC"
+source_url = "https://icc-cricket.com/news/lamichhane-takes-six-as-nepal-bundle-usa-out-for-record-35"
+
+[[milestone]]
+id = "asia-cup-2023"
+date = "2023"
+kind = "debut"
+title = "ACC Premier Cup champions, and an Asia Cup debut"
+stat = "2023"
+stat_label = "first Asia Cup"
+body = "Winning the ACC Men's Premier Cup earned Nepal a first place at the Asia Cup, where they took on Pakistan and India."
+source = "Wikipedia"
+source_url = "https://en.wikipedia.org/wiki/Nepal_national_cricket_team"
+
+[[milestone]]
+id = "mongolia-314"
+date = "2023-09-27"
+kind = "record"
+title = "314 for 3: the first 300 in T20 internationals"
+stat = "314/3"
+stat_label = "highest T20I total"
+body = "At the Asian Games in Hangzhou, Kushal Malla hit the fastest T20I hundred (34 balls) and Dipendra Singh Airee the fastest fifty (9 balls). Nepal hit 26 sixes and won by 273 runs, a record margin."
+source = "ICC"
+source_url = "https://icc-cricket.com/news/nepal-create-history-as-fastest-t20i-fifty-and-century-broken"
+
+[[milestone]]
+id = "airee-six-sixes"
+date = "2024-04-13"
+kind = "record"
+title = "Dipendra Singh Airee hits six sixes in an over"
+stat = "6×6"
+stat_label = "sixes in one over"
+body = "Against Qatar at the ACC Premier Cup, Airee became only the third man to hit six sixes in an over in a men's T20I, after Yuvraj Singh and Kieron Pollard."
+source = "ESPNcricinfo"
+source_url = "https://www.espncricinfo.com/story/nepal-s-dipendra-singh-airee-hits-six-sixes-in-an-over-against-qatar-1429025"
+
+[[milestone]]
+id = "south-africa-2024"
+date = "2024-06"
+kind = "debut"
+title = "Back at the T20 World Cup, and one run short of South Africa"
+stat = "1 run"
+stat_label = "margin of defeat to South Africa"
+body = "Nepal returned to the T20 World Cup after ten years. They came within a single run of beating South Africa, that year's eventual finalists."
+source = "Asia News Network"
+source_url = "https://asianews.network/how-nepal-built-a-cricketing-identity-in-a-decade/"
+
+[[milestone]]
+id = "qualifier-champions"
+date = "2025"
+kind = "win"
+title = "T20 World Cup Qualifier champions"
+stat = "1st"
+stat_label = "Qualifier title"
+body = "Nepal won their T20 World Cup Qualifier for the first time. It sent them to back-to-back World Cups for the first time in their history."
+source = "Wikipedia"
+source_url = "https://en.wikipedia.org/wiki/Nepal_national_cricket_team"
+
+[[milestone]]
+id = "west-indies-series"
+date = "2025-09-29"
+kind = "win"
+title = "First wins over a Full Member, and a series against West Indies"
+stat = "2–0"
+stat_label = "series lead over West Indies"
+body = "In Sharjah, Nepal beat the two-time world champions by 19 runs, then by 90 runs with West Indies all out for 83. It was the biggest win by runs by an Associate over a Full Member, and Nepal's first bilateral series win against a Test nation."
+source = "ICC"
+source_url = "https://www.icc-cricket.com/news/records-fall-as-nepal-create-history-against-west-indies"
+
+[[milestone]]
+id = "england-2026"
+date = "2026-02-08"
+kind = "debut"
+title = "England run close at Wankhede"
+stat = "19,369"
+stat_label = "fans at Wankhede"
+body = "Nepal opened the 2026 T20 World Cup in Mumbai by running England to within four runs, in front of 19,369 people."
+source = "The Kathmandu Post"
+source_url = "https://kathmandupost.com/cricket/2026/02/19/transforming-from-underdogs-to-contenders-nepal-cricket-now-seeks-tangible-backing"
+
+[[milestone]]
+id = "scotland-2026"
+date = "2026-02-17"
+kind = "win"
+title = "First T20 World Cup win in 12 years"
+stat = "7 wkts"
+stat_label = "win over Scotland"
+body = "Dipendra Singh Airee's unbeaten 50 sealed a seven-wicket win over Scotland in Mumbai, Nepal's first World Cup win since 2014, as thousands of Nepali fans filled the Wankhede."
+source = "The Kathmandu Post"
+source_url = "https://kathmandupost.com/cricket/2026/02/18/nepal-sign-off-from-t20-world-cup-with-first-win-in-12-years"
+
+[[milestone]]
+id = "200-internationals"
+date = "2026-04"
+kind = "growth"
+title = "200 international matches, marked with a win"
+stat = "200"
+stat_label = "international matches"
+body = "Nepal reached 200 official internationals with a 37-run win over the UAE in a Cricket World Cup League 2 tri-series."
+source = "The Kathmandu Post"
+source_url = "https://kathmandupost.com/sports/2026/04/28/how-nepal-built-a-cricketing-identity-in-a-decade"
+
+[[milestone]]
+id = "top-three-market"
+date = "2026-08"
+kind = "growth"
+title = "One of cricket's three biggest markets"
+stat = "Top 3"
+stat_label = "ICC market"
+body = "After the 2026 World Cup, Nepal broke into the ICC's top three markets for the first time. The ICC now describes Nepal as one of the game's biggest growth stories."
+source = "Wisden"
+source_url = "https://wisden.com/cricket-features/nepal-cricket-fastest-growing-market-what-next"
+
+[[milestone]]
+id = "u19-women-hosts"
+date = "2026-10"
+kind = "women"
+title = "Nepal will co-host a World Cup"
+stat = "15"
+stat_label = "matches at the 2027 U19 Women's T20 World Cup"
+body = "Nepal will stage 15 matches of the 2027 ICC Under-19 Women's T20 World Cup, bringing a World Cup to Nepali grounds."
+source = "The Kathmandu Post"
+source_url = "https://kathmandupost.com/cricket/2026/10/22/icc-recognises-nepal-premier-league-matches-as-list-a-t20-fixtures"

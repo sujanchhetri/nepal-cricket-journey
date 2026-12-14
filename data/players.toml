@@ -1,0 +1,68 @@
+# ─────────────────────────────────────────────────────────────
+#  Players featured on the page. Only facts with a source in
+#  milestones.toml or a cited article. Add more freely.
+#  milestone = the id of the milestone this player is linked to (optional)
+# ─────────────────────────────────────────────────────────────
+
+[[player]]
+name = "Dipendra Singh Airee"
+role = "All-rounder · T20I captain (2026)"
+highlight = "Fastest T20I fifty (9 balls) and six sixes in an over"
+stat = "9"
+stat_label = "ball fifty"
+milestone = "airee-six-sixes"
+
+[[player]]
+name = "Kushal Malla"
+role = "Batter"
+highlight = "Hit the fastest men's T20I hundred, in 34 balls, against Mongolia"
+stat = "34"
+stat_label = "ball hundred"
+milestone = "mongolia-314"
+
+[[player]]
+name = "Rohit Paudel"
+role = "Captain"
+highlight = "Led Nepal at the 2024 and 2026 T20 World Cups, and to the series win over West Indies"
+stat = "2–0"
+stat_label = "vs West Indies"
+milestone = "west-indies-series"
+
+[[player]]
+name = "Anjali Chand"
+role = "Bowler"
+highlight = "Took 6 for 0, including a hat-trick, on her T20I debut"
+stat = "6/0"
+stat_label = "on debut"
+milestone = "anjali-6-0"
+
+[[player]]
+name = "Sandeep Lamichhane"
+role = "Leg-spinner"
+highlight = "Took 6 for 16 as USA were bowled out for a joint-record 35"
+stat = "6/16"
+stat_label = "vs USA"
+milestone = "usa-35"
+
+[[player]]
+name = "Sompal Kami"
+role = "Fast bowler"
+highlight = "The first Nepali to play at three T20 World Cups (2014, 2024, 2026)"
+stat = "3"
+stat_label = "T20 World Cups"
+milestone = "scotland-2026"
+
+[[player]]
+name = "Aasif Sheikh"
+role = "Wicketkeeper-batter"
+highlight = "Made an unbeaten 68 in the 90-run rout of West Indies"
+stat = "68*"
+stat_label = "vs West Indies"
+milestone = "west-indies-series"
+
+[[player]]
+name = "Subash Khakurel"
+role = "Batter"
+highlight = "Nepal's first T20 World Cup half-century, in 2014"
+stat = "50"
+stat_label = "first at a World Cup"
